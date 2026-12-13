@@ -1,0 +1,17 @@
+# Development tools
+/Tools/
+/Marketing
+
+# Compressed archives
+*.zip
+*.rar
+
+# Excel spreadsheets
+*.xls
+*.xlsx
+*.xlsm
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
